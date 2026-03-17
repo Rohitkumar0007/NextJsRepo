@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 10, "column": 0}, "map": {"version":3,"sources":["file:///C:/Projects/my-next-app/pages/index.js"],"sourcesContent":["import { BuilderComponent, builder } from '@builder.io/react';\r\n\r\nbuilder.init(process.env.NEXT_PUBLIC_BUILDER_API_KEY);\r\n\r\nexport default function Home({ content }) {\r\n  return (\r\n    <div>\r\n      <h1>My Figma Design via Builder.io</h1>\r\n      <BuilderComponent content={content} model=\"page\" />\r\n    </div>\r\n  );\r\n}\r\n\r\nexport async function getStaticProps() {\r\n  const content = await builder.get('page', { url: '/' }).promise();\r\n  return {\r\n    props: { content: content || null },\r\n    revalidate: 5, // optional: Incremental Static Regeneration\r\n  };\r\n}"],"names":[],"mappings":";;;;;;;AAAA;;;AAEA,mNAAO,CAAC,IAAI;AAEG,SAAS,KAAK,EAAE,OAAO,EAAE;IACtC,qBACE,qKAAC;;0BACC,qKAAC;0BAAG;;;;;;0BACJ,qKAAC,4NAAgB;gBAAC,SAAS;gBAAS,OAAM;;;;;;;;;;;;AAGhD;AAEO,eAAe;IACpB,MAAM,UAAU,MAAM,mNAAO,CAAC,GAAG,CAAC,QAAQ;QAAE,KAAK;IAAI,GAAG,OAAO;IAC/D,OAAO;QACL,OAAO;YAAE,SAAS,WAAW;QAAK;QAClC,YAAY;IACd;AACF"}}]
-}
